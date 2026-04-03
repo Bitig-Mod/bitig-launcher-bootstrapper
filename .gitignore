@@ -1,0 +1,4 @@
+bitig-launcher.exe
+*.exe
+cmd/bootstrapper/rsrc.syso
+dist/
